@@ -1,0 +1,20 @@
+{
+    "projects": [
+        {
+            "name": "Game Cloud Gaming - Vixe X",
+            "description": "Thiết kế giao diện ứng dụng Game Cloud, cho phép người dùng chơi game trực tiếp trên thiết bị hiện có mà không cần phần cứng cao cấp, chỉ cần kết nối WiFi hoặc 4G. Phát triển các chức năng: Game Controller, quản lý người chơi, RemoteDesktop, dịch vụ thanh toán và quản lý máy chơi game. Sử dụng Firebase cho chức năng xác thực (Authentication). Thiết kế và tích hợp API để đảm bảo hiệu năng tối ưu cho cả Frontend và Backend. Xây dựng hệ thống Game Streaming với độ trễ siêu thấp và tính ổn định cao. Triển khai Docker và cấu hình hệ thống máy chủ trên Ubuntu Server.",
+            "stack": "Web - NextJS, NodeJS, Firebase, NeonDB, WebSocket, UI/UX Design",
+            "image": "/BannerGame.png",
+            "link": "https://gitlab.com/Quanghoang7743/gamecloud_web"
+        }
+    ],
+    "worksExp": [
+        {
+            "name": "HelloJob",
+            "description": "",
+            "stack": "Web - NextJS, NodeJS, Firebase, Elasticsearch, UI/UX Design, Python",
+            "image": "/project1.png",
+            "link": "https://hellojob.jp"
+        }
+    ]
+}
